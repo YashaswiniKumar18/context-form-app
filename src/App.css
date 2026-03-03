@@ -1,0 +1,58 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.3s ease;
+  font-family: Arial, sans-serif;
+}
+
+.app.light {
+  background-color: #f4f6f9;
+  color: #222;
+}
+
+.app.dark {
+  background-color: #1e1e1e;
+  color: white;
+}
+
+.form-container {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  width: 350px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  transition: 0.3s ease;
+}
+
+.app.dark .form-container {
+  background: #2c2c2c;
+}
+
+.fields input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.btn-section {
+  display: flex;
+  justify-content: space-between;
+}
+
+.btn-section button {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #1976d2;
+  color: white;
+  transition: 0.2s;
+}
+
+.btn-section button:hover {
+  opacity: 0.85;
+}
